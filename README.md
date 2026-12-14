@@ -39,3 +39,4 @@ Full-stack web development with the MERN stack (MongoDB, Express.js, React, Node
   - [Part 9](javascript/part-9)
   - [Part 10](javascript/part-10)
   - [Mini Projects (Todo, Simon Says)](javascript/mini-projects)
+  - [Part 11](javascript/part-11)
