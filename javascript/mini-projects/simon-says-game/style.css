@@ -1,0 +1,42 @@
+body {
+    text-align: center;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 5px solid black;
+    margin-left: 1rem;
+    margin-top: 1rem;
+}
+
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.line-one, .line-two {
+    display: flex;
+}
+
+.one {
+    background-color: yellow;
+}
+
+.two {
+    background-color: blue;
+}
+
+.three {
+    background-color: red;
+}
+
+.four {
+    background-color: green;
+}
+
+.flash {
+    background-color: #ffffff;
+}
