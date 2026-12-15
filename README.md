@@ -42,3 +42,5 @@ Full-stack web development with the MERN stack (MongoDB, Express.js, React, Node
   - [Part 11](javascript/part-11)
   - [Part 12](javascript/part-12)
   - [Part 13](javascript/part-13)
+- [Terminal](docs/terminal.md)
+- [Git and GitHub](docs/git.md)
