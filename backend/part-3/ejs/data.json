@@ -1,0 +1,46 @@
+{
+  "cats": {
+    "name": "cats",
+    "followers": 37080,
+    "following": 11,
+    "posts": [
+      {
+        "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "likes": 270,
+        "comments": 11
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1793882245525-a208e22cb486?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "likes": 562,
+        "comments": 102
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "likes": 1467,
+        "comments": 190
+      }
+    ]
+  },
+  "dogs": {
+    "name": "dogs",
+    "followers": 25900,
+    "following": 159,
+    "posts": [
+      {
+        "image": "https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "likes": 3501,
+        "comments": 76
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1791862634202-8bcb1b4bfbcd?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "likes": 760,
+        "comments": 45
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "likes": 670,
+        "comments": 68
+      }
+    ]
+  }
+}

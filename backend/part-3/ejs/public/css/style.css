@@ -1,0 +1,9 @@
+body {
+    background-color: rgb(0, 0, 0);
+    color: whitesmoke;
+}
+
+img {
+    border-radius: 15px;
+    height: 250px;
+}
